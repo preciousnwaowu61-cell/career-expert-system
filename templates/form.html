@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Career Recommendation - Student Form</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="page-header">
+        <h1>Career Recommendation System</h1>
+        <p>Enter your track, interest type, and WAEC grades below to get your personalised career recommendations.</p>
+    </header>
+
+    <div class="page-content">
+        <form action="/results" method="POST">
+
+            <div class="card">
+                <h2>Your Track</h2>
+                <div class="field-group">
+                    <select name="track" required>
+                        <option value="">-- Select Track --</option>
+                        <option value="Science">Science</option>
+                        <option value="Arts">Arts</option>
+                        <option value="Commercial">Commercial</option>
+                    </select>
+                </div>
+
+                <h2>Your Interest Type</h2>
+                <div class="field-group">
+                    <select name="riasec_type" required>
+                        <option value="">-- Select Interest Type --</option>
+                        <option value="Realistic">Realistic</option>
+                        <option value="Investigative">Investigative</option>
+                        <option value="Artistic">Artistic</option>
+                        <option value="Social">Social</option>
+                        <option value="Enterprising">Enterprising</option>
+                        <option value="Conventional">Conventional</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Your WAEC Grades</h2>
+                <div class="grades-grid">
+
+                    <div class="field-group">
+                        <label>Mathematics</label>
+                        <select name="grade_Mathematics">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>English Language</label>
+                        <select name="grade_English Language">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Biology</label>
+                        <select name="grade_Biology">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Chemistry</label>
+                        <select name="grade_Chemistry">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Physics</label>
+                        <select name="grade_Physics">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Economics</label>
+                        <select name="grade_Economics">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Government</label>
+                        <select name="grade_Government">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>Literature-in-English</label>
+                        <select name="grade_Literature-in-English">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>History</label>
+                        <select name="grade_History">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label>CRS</label>
+                        <select name="grade_CRS">
+                            <option value="">-- Not Taken --</option>
+                            <option value="A1">A1</option>
+                            <option value="B2">B2</option>
+                            <option value="B3">B3</option>
+                            <option value="C4">C4</option>
+                            <option value="C5">C5</option>
+                            <option value="C6">C6</option>
+                            <option value="D7">D7</option>
+                            <option value="E8">E8</option>
+                            <option value="F9">F9</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">Get My Recommendations</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>
